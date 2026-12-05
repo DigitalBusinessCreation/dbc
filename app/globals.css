@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --dbc-navy: #050b1f;
+  --dbc-cyan: #22b8f0;
+  --dbc-orange: #ff7a1a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--dbc-navy);
+  color: #eef4ff;
+  font-family: Inter, system-ui, sans-serif;
+}
